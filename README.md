@@ -1,8 +1,8 @@
 ## Hi there 👋
-
+<!-- 
 <div align="center">
   <img src="https://raw.githubusercontent.com/GeumBinLee/GeumBinLee/refs/heads/main/assets/title_img.webp" />
-</div>
+</div>-->
 - 🔭 I’m currently working on Flutter projects for building mobile applications.<br>
 - 🌱 I’m currently learning React for front-end development.<br>
 - 👯 I’m looking to collaborate on projects involving mobile app development and back-end systems.<br>
@@ -78,4 +78,11 @@
 </div>
 
 
-![Geumbin's GitHub stats](https://github-readme-stats.vercel.app/api?username=dnfto&show_icons=true&theme=radical)
+<p>Made my own Obsidian plugin related to learning Japanese! Check it out and show it some love! 🙌</p>
+
+<p>
+  <a href="https://community.obsidian.md/plugins/custom-furigana" target="_blank">Custom Furigana</a>
+</p>
+<p>
+  <a href="https://community.obsidian.md/plugins/custom-furigana" target="_blank">Custom Furigana</a>
+</p>
